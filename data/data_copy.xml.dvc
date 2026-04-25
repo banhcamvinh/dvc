@@ -1,0 +1,5 @@
+outs:
+- md5: 2396d509eefce2c4ca89fb44b8c6e18c
+  size: 14445825
+  hash: md5
+  path: data_copy.xml
